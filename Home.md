@@ -1,1 +1,1 @@
-Welcome to the Deezer-API wiki!
+Related actions not included in the actual endpoints to prevent code duplication.
